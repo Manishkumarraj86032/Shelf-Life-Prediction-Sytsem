@@ -1,0 +1,5 @@
+train: dataset_yolo/images/train
+val: dataset_yolo/images/val
+
+nc: 14
+names: ['banana_0', 'banana_1', 'blackberries_2', 'raspberry_3', 'lemon_4', 'lemon_5', 'grapes_6', 'grapes_7', 'tomato_8', 'tomato_9', 'apple_10', 'apple_11', 'chilli_12', 'chilli_13']
